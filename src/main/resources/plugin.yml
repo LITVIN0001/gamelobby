@@ -1,0 +1,61 @@
+name: GameLobby
+main: ru.lobby.GameLobby
+version: 1.0.0
+api: ["1.0.0"]
+author: you
+description: Лобби и меню выбора режимов
+
+commands:
+  lobby:
+    description: Вернуться в лобби
+    usage: /lobby
+    aliases: [hub]
+  modes:
+    description: Открыть меню режимов
+    usage: /modes
+    aliases: [menu, games]
+  donate:
+    description: Открыть меню доната
+    usage: /donate
+    aliases: [shop, vip]
+  setlobby:
+    description: Установить точку лобби
+    usage: /setlobby
+    permission: gamelobby.admin
+  lobbyreload:
+    description: Перезагрузить конфиг
+    usage: /lobbyreload
+    permission: gamelobby.admin
+  spawn:
+    description: Телепорт на спавн выживания
+    usage: /spawn
+  setspawn:
+    description: Установить спавн выживания
+    usage: /setspawn
+    permission: gamelobby.admin
+  warp:
+    description: Телепорт на варп
+    usage: /warp [имя]
+  warps:
+    description: Список варпов
+    usage: /warps
+  setwarp:
+    description: Создать варп
+    usage: /setwarp <имя>
+    permission: gamelobby.admin
+  delwarp:
+    description: Удалить варп
+    usage: /delwarp <имя>
+    permission: gamelobby.admin
+  area:
+    description: Задать зону шахты или PvP-арены
+    usage: /area <mine|pvp> <1|2>
+    permission: gamelobby.admin
+  kills:
+    description: Твои убийства на арене
+    usage: /kills
+
+permissions:
+  gamelobby.admin:
+    description: Управление лобби
+    default: op

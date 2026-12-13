@@ -1,0 +1,85 @@
+# Цвета: используй & (например &l = жирный, &b = голубой)
+
+lobby:
+  # false = брать точку спавна основного мира. После /setlobby станет true
+  set: false
+  world: world
+  x: 0.5
+  y: 100.0
+  z: 0.5
+  yaw: 0.0
+  pitch: 0.0
+
+item:
+  name: "&l&bВыбор режима"
+  slot: 4
+
+survival:
+  # Имя папки мира выживания в worlds/
+  world: survival
+  # Радиус защиты спавна (блоки), там нельзя строить и ломать
+  spawn-protect-radius: 25
+  # Через сколько секунд блоки в шахте восстанавливаются
+  mine-regen-seconds: 30
+  # true = PvP работает только на арене
+  pvp-only-in-arena: true
+
+donate-item:
+  name: "&l&aДонат"
+  slot: 6
+
+donate:
+  title: "&l&6Донат"
+  content: "Выбери привилегию, чтобы узнать подробности"
+  # Показывается внизу карточки привилегии. Ссылку нельзя нажать, игрок её перепишет
+  pay-text: "&fОплата: &bexample.com/donate\n&7Вопросы: Discord discord.gg/example"
+  # perks - это только описание для игрока, сами возможности настраиваются отдельно
+  ranks:
+    - name: "&l&aVIP"
+      price: "99 руб."
+      perks:
+        - "Префикс [VIP] в чате"
+        - "Вход на заполненный сервер"
+    - name: "&l&bPREMIUM"
+      price: "249 руб."
+      perks:
+        - "Всё из VIP"
+        - "Полёт в лобби"
+        - "Эффекты в лобби"
+    - name: "&l&6LEGEND"
+      price: "499 руб."
+      perks:
+        - "Всё из PREMIUM"
+        - "Особый питомец"
+        - "Приоритет в очереди на режимы"
+
+menu:
+  title: "&l&6Выбор режима"
+  content: "Нажми на режим, чтобы начать игру"
+
+messages:
+  welcome: "&aДобро пожаловать на сервер, &e{player}&a!"
+  soon: "&cЭтот режим скоро откроется"
+  no-world: "&cМир не найден"
+  bad-transfer: "&cОшибка адреса сервера"
+
+# type:
+#   transfer - перенос на другой сервер, value: "ip:порт"
+#   world    - телепорт в мир, value: имя папки мира (gamemode: survival/creative/adventure)
+#   command  - команда от имени игрока, value: "команда без /"
+#   console  - команда от консоли, value: "команда без /", {player} = ник
+#   survival - вход в режим выживания (спавн, варпы, шахта, PvP-арена)
+#   none     - заглушка "скоро"
+modes:
+  - name: "&l&cBedWars\n&r&7Командная игра"
+    type: none
+    value: ""
+  - name: "&l&bSkyWars\n&r&7Бой на островах"
+    type: none
+    value: ""
+  - name: "&l&aВыживание\n&r&7Обычный мир"
+    type: survival
+    value: ""
+  - name: "&l&eДругой сервер\n&r&7Перенос по IP"
+    type: transfer
+    value: "127.0.0.1:19133"
